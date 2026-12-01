@@ -10,8 +10,8 @@ Berdasarkan masalah pribadi saat menyusun daftar belanja mingguan, catatan belan
 
 3. Solusi & Batasan
 
-Solusi berupa program terminal bahasa C untuk mengelola daftar belanja mingguan: menambah item, melihat daftar beserta subtotal dan total estimasi, menghitung rekap anggaran serta status/prioritas, mengurutkan item, dan mencari item.
-Batasan: Berjalan di terminal tanpa database, harga berupa estimasi input pengguna (bukan harga pasar realtime), dan difokuskan hanya pada satu siklus belanja mingguan.
+- Solusi berupa program terminal bahasa C untuk mengelola daftar belanja mingguan: menambah item, melihat daftar beserta subtotal dan total estimasi, menghitung rekap anggaran serta status/prioritas, mengurutkan item, dan mencari item.
+- Batasan: Berjalan di terminal tanpa database, harga berupa estimasi input pengguna (bukan harga pasar realtime), dan difokuskan hanya pada satu siklus belanja mingguan.
 
 4. Rencana Data, Sorting, dan Searching
 
