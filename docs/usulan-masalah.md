@@ -10,11 +10,11 @@ Berdasarkan masalah pribadi saat menyusun daftar belanja mingguan, catatan belan
 
 3. Solusi & Batasan
 
-- Solusi berupa program terminal bahasa C untuk mengelola daftar belanja mingguan: menambah item, melihat daftar beserta subtotal dan total estimasi, menghitung rekap anggaran serta status/prioritas, mengurutkan item, dan mencari item.
+- Solusi: Program terminal bahasa C untuk melihat daftar belanja wajib atau menambahkan daftar belanja baru, mengurutkan item berdasarkan prioritas (1 sampai 3), menghitung total harga serta mengecek batas anggaran mingguan (Rp700.000), dan mencari nama barang tertentu.
 - Batasan: Berjalan di terminal tanpa database, harga berupa estimasi input pengguna (bukan harga pasar realtime), dan difokuskan hanya pada satu siklus belanja mingguan.
 
 4. Rencana Data, Sorting, dan Searching
 
-- Data: Array ItemBelanja berkapasitas maksimal 100 item (dengan 5 data contoh simulasi), berisi nama, kategori, prioritas (1–3), jumlah, estimasi harga satuan, dan status beli.
+- Data: Array berkapasitas maksimal 100 item (dengan 5 data contoh simulasi awal), berisi nama barang, prioritas (1-3), dan estimasi harga.
 - Sorting: Algoritma pengurutan menggunakan Bubble Sort berdasarkan prioritas (1-3).
 - Searching: Algoritma pencarian menggunakan Linear Search berdasarkan nama barang.
